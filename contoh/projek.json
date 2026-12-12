@@ -1,0 +1,30 @@
+{
+  "namaProjek": "Contoh SkillVideoMarvis",
+  "tempoh": 15,
+  "warna": { "latar": "#071426", "aksen": "#19c3b2", "aksen2": "#2fe0cd", "atasAksen": "#05202a" },
+  "suara": [
+    { "mula": 0.4, "teks": "Satu idea boleh jadi satu video." },
+    { "mula": 4.1, "teks": "Tulis skrip, susun gambar, dan semak masanya." },
+    { "mula": 9.0, "teks": "Enjin ini lukis setiap bingkai." }
+  ],
+  "terowong": ["foto/contoh-1.jpg", "foto/contoh-2.jpg", "foto/contoh-3.jpg", "foto/contoh-4.jpg", "foto/contoh-1.jpg", "foto/contoh-2.jpg", "foto/contoh-3.jpg", "foto/contoh-4.jpg"],
+  "syot": [
+    { "a": 0 },
+    { "a": 3.8, "foto": "foto/contoh-2.jpg", "bingkai": true, "zum": [1, 1.07], "peralihan": "zum" },
+    { "a": 6.4, "foto": "foto/contoh-3.jpg", "x": 0.5, "y": 0.5, "zum": [1, 1.12], "peralihan": "kiri" },
+    { "a": 8.8, "peralihan": "sapu" },
+    { "a": 12.2, "peralihan": "zum" }
+  ],
+  "tiga_d": [
+    { "jenis": "terowong", "a": 0, "b": 3.9 },
+    { "jenis": "glob", "a": 8.7, "b": 12.1 }
+  ],
+  "tajuk": [
+    { "a": 0.3, "b": 3.7, "letak": "tengah", "kecil": "Video contoh", "baris": ["Satu idea,", "*satu video*"] },
+    { "a": 4.0, "b": 6.3, "kecil": "Langkah 1", "baris": ["Tulis", "*skrip*"] },
+    { "a": 6.5, "b": 8.7, "kecil": "Langkah 2", "baris": ["Susun", "*gambar*"] },
+    { "a": 9.0, "b": 12.1, "kecil": "Langkah 3", "baris": ["Render", "*setiap bingkai*"] }
+  ],
+  "nama": [],
+  "tamat": { "a": 12.4, "tajuk": "Giliran anda", "subtajuk": "SkillVideoMarvis", "butang": "Cuba sekarang" }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "skill-video-marvis",
+  "version": "1.0.0",
+  "description": "Skill dan enjin video menegak 9:16: skrip, suara ElevenLabs, sari kata ikut perkataan, motion 3D (three.js + GSAP), muzik dan draf CapCut.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "semak": "node skrip/semak.mjs",
+    "demo": "node skrip/demo.mjs",
+    "suara": "node skrip/suara.mjs",
+    "bina": "node skrip/bina.mjs",
+    "uji": "node skrip/render.mjs uji",
+    "render": "node skrip/render.mjs semua",
+    "adun": "node skrip/adun.mjs",
+    "siap": "node skrip/bina.mjs && node skrip/render.mjs semua && node skrip/adun.mjs"
+  },
+  "dependencies": {
+    "@fontsource/plus-jakarta-sans": "^5.1.0",
+    "gsap": "^3.12.5",
+    "three": "^0.170.0"
+  }
+}
