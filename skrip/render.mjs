@@ -20,7 +20,20 @@ const pelayan = http.createServer((q, s) => {
 });
 await new Promise(r => pelayan.listen(0, '127.0.0.1', r));
 const br = cariBrowser(); if (!br) berhenti('Chrome atau Edge tidak dijumpai. Isi BROWSER_PATH dalam .env.');
+// Tutup pelayar render yang tertinggal apabila larian terdahulu dihentikan secara paksa.
+// Hanya pelayar dalam folder svm- yang proses induknya sudah mati, dan GUID DevTools mesti sepadan.
+async function kemasYatim() {
+  const hidup = pid => { try { process.kill(pid, 0); return true; } catch (e) { return e.code === 'EPERM'; } };
+  for (const n of fs.readdirSync(os.tmpdir()).filter(n => n.startsWith('svm-'))) try {
+    const d = path.join(os.tmpdir(), n), pid = +fs.readFileSync(path.join(d, 'induk.pid'), 'utf8'); if (!pid || hidup(pid)) continue;
+    const [port, laluan] = fs.readFileSync(path.join(d, 'DevToolsActivePort'), 'utf8').trim().split(/\r?\n/);
+    const v = await (await fetch(`http://127.0.0.1:${port}/json/version`, { signal: AbortSignal.timeout(1500) })).json(); if (!v.webSocketDebuggerUrl.endsWith(laluan)) continue;
+    const ws = new WebSocket(v.webSocketDebuggerUrl); await new Promise((r, x) => { ws.onopen = r; ws.onerror = x; }); ws.send(JSON.stringify({ id: 1, method: 'Browser.close' })); await new Promise(r => { ws.onclose = r; setTimeout(r, 1500); });
+  } catch { }
+}
+await kemasYatim();
 const prof = fs.mkdtempSync(path.join(os.tmpdir(), 'svm-'));
+fs.writeFileSync(path.join(prof, 'induk.pid'), String(process.pid));
 const px = spawn(br, ['--headless=new', '--remote-debugging-port=0', '--user-data-dir=' + prof, '--enable-gpu', '--ignore-gpu-blocklist', '--no-first-run', '--force-device-scale-factor=1', '--window-size=1080,1920', 'about:blank'], { stdio: 'ignore' });
 let cdp; const tutup = async k => { try { if (cdp) await Promise.race([cdp('Browser.close'), tunggu(1500)]); } catch { } try { px.kill(); } catch { } pelayan.close(); process.exit(k); };
 let port; for (let i = 0; i < 60 && !port; i++) { await tunggu(250); try { port = fs.readFileSync(path.join(prof, 'DevToolsActivePort'), 'utf8').split('\n')[0]; } catch { } }
