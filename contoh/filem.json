@@ -1,0 +1,33 @@
+{
+  "tempoh": 36,
+  "fps": 25,
+  "gaya": { "gred": true, "bijian": true, "vignet": true, "nisbah": 2.39, "aksen": "#ff9628" },
+  "syot": [
+    { "a": 0 },
+    { "a": 3, "klip": "klip-1.mp4", "mula": 0, "masuk": "naik" },
+    { "a": 10, "klip": "klip-2.mp4", "mula": 1, "bunyi": -22 },
+    { "a": 16, "klip": "klip-3.mp4", "mula": 0, "masuk": "larut" },
+    { "a": 21, "foto": ["foto-1.jpg", "foto-2.jpg", "foto-3.jpg"], "masuk": "larut" },
+    { "a": 27, "foto": "foto-2.jpg", "malap": 0.5, "masuk": "larut" }
+  ],
+  "hentak": [10, 33],
+  "teks": [
+    { "a": 0.5, "b": 2.8, "jenis": "pembuka", "baris": ["SEBUAH FILEM ARAHAN", "NAMA ANDA"] },
+    { "a": 10, "b": 12.5, "jenis": "tajuk", "baris": ["TAJUK", "FILEM"] },
+    { "a": 16.5, "b": 19.2, "jenis": "tempat", "baris": ["NAMA TEMPAT", "10:30 PAGI"] },
+    { "a": 27.4, "b": 32.6, "jenis": "kredit", "baris": [["PENGARAH", "NAMA ANDA"], ["JURUKAMERA", "NAMA KAWAN"], ["SKOR ASAL", "SKILLVIDEOMARVIS"]] },
+    { "a": 33, "b": 35.6, "jenis": "tajuk", "baris": ["JUMPA", "LAGI"] }
+  ],
+  "dialog": [],
+  "narator": [
+    { "a": 4, "teks": "Pukul lapan pagi. Semua orang dah siap nak jalan." },
+    { "a": 21.6, "teks": "Singgah makan, singgah pantai. Tak ada siapa nak cepat." }
+  ],
+  "skor": [
+    { "a": 0, "b": 10, "mood": "prolog" },
+    { "a": 10, "b": 20, "mood": "epik" },
+    { "a": 20, "b": 27, "mood": "tenang" },
+    { "a": 27, "b": 33, "mood": "kredit" },
+    { "a": 33, "b": 36, "mood": "tamat" }
+  ]
+}

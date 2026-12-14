@@ -1,0 +1,23 @@
+{
+  "tempoh": 20,
+  "fps": 24,
+  "gaya": { "gred": true, "bijian": false, "vignet": false, "nisbah": 0, "aksen": "#ffd400" },
+  "syot": [
+    { "a": 0, "klip": "pov.mp4", "mula": 0, "bunyi": -14, "zum": [1, 1.02] },
+    { "a": 7, "klip": "pov.mp4", "mula": 12, "bunyi": -14, "zum": [1, 1.03] },
+    { "a": 14, "klip": "pov.mp4", "mula": 0, "bunyi": -14, "zum": [1.02, 1], "masuk": "larut" }
+  ],
+  "teks": [
+    { "a": 0.2, "b": 3, "jenis": "fakta", "baris": "POV: PAGI AHAD, JALAN KOSONG" },
+    { "a": 7.2, "b": 9.6, "jenis": "tempat", "baris": ["NAMA JALAN", "7:42 PAGI"] }
+  ],
+  "dialog": [],
+  "narator": [],
+  "skor": [
+    { "a": 0, "b": 3, "mood": "prolog" },
+    { "a": 3, "b": 17, "mood": "tenang" },
+    { "a": 17, "b": 20, "mood": "tamat" }
+  ],
+  "muzik_turun": 0,
+  "muzik_senyap": [[0, 3]]
+}

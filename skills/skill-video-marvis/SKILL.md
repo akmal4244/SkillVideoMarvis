@@ -9,6 +9,15 @@ Satu aliran kerja untuk video pendek. Enjin dalam repo ini melukis setiap bingka
 
 Semua kunci dan log masuk milik pengguna. Jika satu kunci tiada, beritahu nama pemboleh ubah yang perlu diisi dalam `.env`, kemudian teruskan bahagian yang boleh dibuat tanpanya. Jangan minta kunci ditampal dalam sembang, jangan cetak kunci, jangan commit `.env`.
 
+## Skill khusus
+
+Pilih skill khusus jika video itu jenis berikut, kemudian kembali ke fail ini untuk standard asas:
+- Filem sinematik daripada rakaman asal: `skill-video-marvis-filem`
+- Review produk atau affiliate: `skill-video-marvis-affiliate`
+- POV tanpa suara latar: `skill-video-marvis-pov`
+- Episod, vlog, Q&A: `skill-video-marvis-episod`
+- Acara, kursus, majlis: `skill-video-marvis-acara`
+
 ## Mula
 
 1. Jalankan `npm run semak`. Baiki perkara bertanda TIADA.

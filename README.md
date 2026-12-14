@@ -71,10 +71,49 @@ Atau jalankan sendiri:
 
 Panduan: [skrip](skills/skill-video-marvis/rujukan/skrip.md), [skema projek.json](skills/skill-video-marvis/rujukan/projek-json.md), [pilihan alat](skills/skill-video-marvis/rujukan/alat.md), [CapCut](skills/skill-video-marvis/rujukan/capcut.md).
 
+## Filem sinematik daripada rakaman asal
+
+Enjin kedua dalam `filem/` (Python) menjadikan rakaman asal sebuah filem pendek 16:9 dan 9:16 sekali gus. Ciri:
+
+- Jalur hitam 2.39:1 untuk 16:9, sari kata dalam jalur bawah
+- Gred warna filem, vignet dan bijian halus; rakaman HDR telefon ditukar ke SDR secara automatik
+- Kad pembuka, tajuk, kad tempat dan masa, kredit, adegan selepas kredit
+- Suara asal dibersihkan dan disamakan aras; narator ElevenLabs dengan sari kata ikut perkataan
+- Skor orkestra asal yang dijana dalam kod (tiada sampel orang lain), dengan mood ikut babak
+- Muzik turun automatik semasa orang bercakap; bunyi tempat kejadian kekal di bawah
+- Semakan sebelum render: fail ada, klip cukup panjang, suara tidak bertindih, teks tidak bertindih atau terkeluar
+
+```bash
+pip install -r filem/requirements.txt
+python filem/filem.py demo      # projek contoh tanpa kunci dalam projek-filem/
+python filem/filem.py semak
+python filem/filem.py uji       # helaian bingkai dalam projek-filem/uji/
+python filem/filem.py siap      # projek-filem/siap_16x9.mp4 dan siap_9x16.mp4
+```
+
+Skema: [filem.json](skills/skill-video-marvis-filem/rujukan/filem-json.md). Contoh: `contoh/filem.json`, `contoh/pov.json`.
+
+## Skill mengikut jenis video
+
+| Skill | Untuk |
+|---|---|
+| [skill-video-marvis](skills/skill-video-marvis/SKILL.md) | Asas: video menegak bersuara, sari kata, motion 3D, CapCut |
+| [skill-video-marvis-filem](skills/skill-video-marvis-filem/SKILL.md) | Filem pendek sinematik daripada rakaman perjalanan atau acara |
+| [skill-video-marvis-affiliate](skills/skill-video-marvis-affiliate/SKILL.md) | Review produk dan video affiliate yang jujur |
+| [skill-video-marvis-pov](skills/skill-video-marvis-pov/SKILL.md) | POV motosikal, kereta, kerja; bunyi asal, licin |
+| [skill-video-marvis-episod](skills/skill-video-marvis-episod/SKILL.md) | Episod bersiri, vlog, sesi soal jawab |
+| [skill-video-marvis-acara](skills/skill-video-marvis-acara/SKILL.md) | Video acara, kursus dan majlis |
+
+Pasang semua sekali gus:
+
+```bash
+cp -r skills/skill-video-marvis* ~/.claude/skills/
+```
+
 ## Tanggungjawab anda
 
 Guna suara klon hanya untuk suara anda sendiri atau dengan izin pemiliknya. Pastikan anda ada hak ke atas foto dan muzik. Semak fakta sebelum terbit. CapCut, Canva, Gemini, ChatGPT, Claude dan ElevenLabs ialah jenama pemilik masing-masing; projek ini tiada kaitan rasmi dengan mereka.
 
 ## Lesen
 
-Kod: [MIT](LICENSE). three.js (MIT), GSAP (lesen Standard GSAP) dan Plus Jakarta Sans (OFL) dipasang melalui npm di bawah lesen masing-masing.
+Kod: [MIT](LICENSE). three.js (MIT), GSAP (lesen Standard GSAP), Plus Jakarta Sans (OFL) dan Barlow Condensed (OFL, `filem/fon/OFL.txt`) dipasang melalui npm di bawah lesen masing-masing.
